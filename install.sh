@@ -1111,11 +1111,12 @@ cat <<'EOF' > "$HOME/.config/dms/settings.json"
   "blurStrength": 56,
   "foregroundLayerTransparency": 0.78,
   "blurLayerOutlineOpacity": 0.1,
+  "floatingWindowTitleBars": false,
   "matugenSeedColor": ""
 }
 EOF
 
-step "Writing frosted blur settings for Dux Files, Dux Edit, Dux Calendar, and Kitty"
+step "Writing frosted blur & hidden titlebar settings for Dux Files, Dux Edit, Dux Calendar, and Kitty"
 for app_cfg in \
   "$HOME/.config/dfiles/ui-settings.json" \
   "$HOME/.config/dux/edit/settings.json" \
@@ -1125,7 +1126,8 @@ for app_cfg in \
   "blurEnabled": true,
   "floatingWindowTransparency": 0.76,
   "floatingWindowForegroundLayers": true,
-  "floatingWindowForegroundTransparency": 0.78
+  "floatingWindowForegroundTransparency": 0.78,
+  "windowTitleBars": false
 }
 EOF
 done
